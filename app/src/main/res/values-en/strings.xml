@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">TodoApp</string>
+
+    <!-- List Screen -->
+    <string name="screen_list_title">My Tasks</string>
+    <string name="screen_list_empty">No tasks yet</string>
+    <string name="screen_list_no_results">No results for \"%1$s\"</string>
+    <string name="search_placeholder">Search a task...</string>
+    <string name="add_task_content_desc">Add a task</string>
+    <string name="change_theme_content_desc">Change theme</string>
+    <string name="change_source_content_desc">Change data source</string>
+
+    <!-- Detail Screen -->
+    <string name="screen_detail_title">Details</string>
+    <string name="edit_task_content_desc">Edit</string>
+    <string name="delete_task_content_desc">Delete</string>
+    <string name="description_label">Description</string>
+    <string name="no_description">No description provided.</string>
+    <string name="dates_label">Dates &amp; Deadline</string>
+    <string name="created_at_label">Created on</string>
+    <string name="updated_at_label">Updated on</string>
+    <string name="due_date_label">Deadline: %1$s</string>
+    <string name="back_content_desc">Back</string>
+
+    <!-- Form Screen -->
+    <string name="screen_form_new_title">New Task</string>
+    <string name="screen_form_edit_title">Edit Task</string>
+    <string name="title_label">Title</string>
+    <string name="title_placeholder">What are you going to do?</string>
+    <string name="title_error">Title is required</string>
+    <string name="description_placeholder">More details...</string>
+    <string name="description_error">Description is required</string>
+    <string name="category_label">Category</string>
+    <string name="status_label">Status</string>
+    <string name="priority_label">Priority</string>
+    <string name="due_date_field_label">Due Date</string>
+    <string name="due_date_placeholder">Set a deadline</string>
+    <string name="due_date_error">Due date is required</string>
+    <string name="location_label">Location (GPS)</string>
+    <string name="get_location_btn">My Location</string>
+    <string name="photos_label">Photos</string>
+    <string name="add_photo_btn">Add Photo</string>
+    <string name="btn_create">Create Task</string>
+    <string name="btn_save">Save Changes</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="close_content_desc">Close</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Delete task?</string>
+    <string name="dialog_delete_msg">Are you sure you want to delete this task? This action is irreversible.</string>
+
+    <!-- Sources -->
+    <string name="source_in_memory">Memory (Temporary)</string>
+    <string name="source_room">Local (Room)</string>
+    <string name="source_firestore">Cloud (Firestore)</string>
+
+</resources>

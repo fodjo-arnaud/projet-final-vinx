@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">TodoApp</string>
+
+    <!-- Écran Liste -->
+    <string name="screen_list_title">Mes Tâches</string>
+    <string name="screen_list_empty">Aucune tâche pour le moment</string>
+    <string name="screen_list_no_results">Aucun résultat pour \"%1$s\"</string>
+    <string name="search_placeholder">Rechercher une tâche...</string>
+    <string name="add_task_content_desc">Ajouter une tâche</string>
+    <string name="change_theme_content_desc">Changer le thème</string>
+    <string name="change_source_content_desc">Changer la source de données</string>
+
+    <!-- Écran Détails -->
+    <string name="screen_detail_title">Détails</string>
+    <string name="edit_task_content_desc">Modifier</string>
+    <string name="delete_task_content_desc">Supprimer</string>
+    <string name="description_label">Description</string>
+    <string name="no_description">Aucune description fournie.</string>
+    <string name="dates_label">Dates &amp; Échéance</string>
+    <string name="created_at_label">Créée le</string>
+    <string name="updated_at_label">Modifiée le</string>
+    <string name="due_date_label">Échéance : %1$s</string>
+    <string name="back_content_desc">Retour</string>
+
+    <!-- Formulaire -->
+    <string name="screen_form_new_title">Nouvelle tâche</string>
+    <string name="screen_form_edit_title">Modifier la tâche</string>
+    <string name="title_label">Titre</string>
+    <string name="title_placeholder">Qu\'allez-vous faire ?</string>
+    <string name="title_error">Le titre est obligatoire</string>
+    <string name="description_placeholder">Plus de détails...</string>
+    <string name="description_error">La description est obligatoire</string>
+    <string name="category_label">Catégorie</string>
+    <string name="status_label">Statut</string>
+    <string name="priority_label">Priorité</string>
+    <string name="due_date_field_label">Date d\'échéance</string>
+    <string name="due_date_placeholder">Définir une échéance</string>
+    <string name="due_date_error">La date d\'échéance est obligatoire</string>
+    <string name="location_label">Localisation (GPS)</string>
+    <string name="get_location_btn">Ma position</string>
+    <string name="photos_label">Photos</string>
+    <string name="add_photo_btn">Ajouter Photo</string>
+    <string name="btn_create">Créer la tâche</string>
+    <string name="btn_save">Enregistrer les modifications</string>
+    <string name="btn_confirm">Confirmer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="close_content_desc">Fermer</string>
+
+    <!-- Dialogues -->
+    <string name="dialog_delete_title">Supprimer la tâche ?</string>
+    <string name="dialog_delete_msg">Voulez-vous vraiment supprimer cette tâche ? Cette action est irréversible.</string>
+
+    <!-- Sources -->
+    <string name="source_in_memory">Mémoire (Temporaire)</string>
+    <string name="source_room">Local (Room)</string>
+    <string name="source_firestore">Cloud (Firestore)</string>
+
+</resources>
